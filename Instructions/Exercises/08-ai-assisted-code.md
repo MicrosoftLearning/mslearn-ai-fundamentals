@@ -18,7 +18,7 @@ This exercise should take approximately **20** minutes to complete.
 
 > **Note**: This exercise requries a [GitHub Copilot plan](https://github.com/features/copilot/plans){:target="_blank"}!
 
-## Use an MAI Code model in GitHub Copilot
+## Generate code with GitHub Copilot
 
 GitHub Copilot is an AI assistant that can generate code based on natural language descriptions of the applications and features you want to build.
 
@@ -43,6 +43,8 @@ GitHub Copilot is an AI assistant that can generate code based on natural langua
 
     ![Screenshot of a bill splitter app generated using GitHub Copilot.](./media/github-coded-app.png)
 
+## Modify code with GitHub Copilot
+
 1. Return to the GitHub Copilot page, and enter the following prompt:
 
     ```prompt
@@ -52,6 +54,8 @@ GitHub Copilot is an AI assistant that can generate code based on natural langua
 1. Download the new version of the app, replacing the original file, and test it.
 
     ![Screenshot of the updated bill splitter app generated using GitHub Copilot.](./media/github-coded-app-v2.png)
+
+## Explain code with GitHub Copilot
 
 1. Return to the GitHub Copilot page, and enter the following prompt:
 
@@ -63,6 +67,6 @@ GitHub Copilot is an AI assistant that can generate code based on natural langua
 
 ## Summary
 
-In this exercise, you used GitHub Copilot to generate modify, and explain application code.
+In this exercise, you used GitHub Copilot to generate, modify, and explain application code.
 
 While the functionality in the GitHub Copilot web interface offers a simple AI-assisted coding experience, for most real-world development tasks you can take advantage of more comprehensive functionality in the GitHub Copilot application or command line interface, or by using the GitHub Copilot integration in popular development tools like Visual Studio Code. You'll find more details and download options in the [GitHub Copilot page](https://github.com/features/copilot){:target="_blank"}.
