@@ -51,6 +51,8 @@ GitHub Copilot is an AI assistant that can generate code based on natural langua
    Update the app to add a slider under the bill total so the user can specify a tip percentage (from 0% to 100% with a default of 20%). The calculated per-person amount should reflect the total including the tip.
     ```
 
+1. Wait for GitHub Copilot to complete the updates, and note that a new version of the HTML file has been generated.
+
 1. Download the new version of the app, replacing the original file, and test it.
 
     ![Screenshot of the updated bill splitter app generated using GitHub Copilot.](./media/github-coded-app-v2.png)
