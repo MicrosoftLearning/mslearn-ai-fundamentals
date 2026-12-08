@@ -100,7 +100,7 @@ Now suppose you need to extract data fields from scanned receipts to help automa
 
 As a developer, you can also use code to extract meaning from content. The Foundry playground provides various code samples to get you started with information extraction with Azure Content Understanding.
 
-1. Let's take a closer look at the Python code for document layout analysis. In the Content Understanding playground, while viewing the results of the **Receipt** analyzer, select **View Code** tab. The following code is provided:
+1. Let's take a closer look at the Python code for document layout analysis. In the Content Understanding playground, while viewing the results of the **Receipt** analyzer, select **Code** tab. The following code is provided:
 
     ```python  
     """
