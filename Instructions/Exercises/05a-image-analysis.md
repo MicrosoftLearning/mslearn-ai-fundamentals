@@ -83,6 +83,8 @@ In the Navigation pane, select the **Catalog** page.
 
    ![Screenshot of a chat with an image in a prompt.](./media/image_prompt.png)
 
+    > **TIP**: If an error occurs due to instant reference quota still being initialized, in the **Model** list, select **Browse more models** and then search for and deploy any available gpt-5 or later model.
+
 1. Submit prompts that include the other images, such as `What is this?` or `Tell me about this.`
 
 ### View code

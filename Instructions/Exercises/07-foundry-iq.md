@@ -73,6 +73,8 @@ Now you're ready to create an agent that can help employees with expense claims.
 
     The agent should respond with an appropriate answer based on its instructions.
 
+    > **TIP**: If an error occurs due to instant reference quota still being initialized, in the **Model** list, select **Browse more models** and then search for and deploy any available gpt-5 or later model.
+
 1. Now try this:
 
     ```

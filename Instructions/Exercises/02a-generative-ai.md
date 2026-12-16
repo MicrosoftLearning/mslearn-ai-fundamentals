@@ -80,6 +80,8 @@ You can use the playground to explore the model by chatting with it.
 
     ![Screenshot of the chat pane with a response.](./media/chat_response.png)
 
+    > **TIP**: If an error occurs due to instant reference quota still being initialized, in the **Model** list, select **Browse more models** and then search for and deploy any available gpt-5 or later model.
+
 1. Enter a follow-up prompt, such as `Tell me more about her work with Charles Babbage.` and review the response.
 
     > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Generative AI chat applications often include the conversation history in the prompt; so the context of the conversation is retained between messages. In this case, "her" is interpreted as referring to Ada Lovelace.

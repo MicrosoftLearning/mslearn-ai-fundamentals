@@ -143,6 +143,8 @@ Your Microsoft Foundry resource provides an endpoint in which you can deploy mod
 
 1. Review the response, and then ask a follow-up prompt, like `Tell me more about her work with Charles Babbage.`
 
+    > **TIP**: If an error occurs due to instant reference quota still being initialized, in the **Model** list, select **Browse more models** and then search for and deploy any available gpt-5 or later model.
+
 ## Use your Foundry resource endpoint
 
 Now that you have a Microsoft Foundry resource in Azure, you can use its models and tools from client applications. In this exercise, we'll use a simple AI chat application that has been provided for you.

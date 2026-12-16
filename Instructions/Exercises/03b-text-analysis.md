@@ -101,6 +101,8 @@ For example, suppose you've found an old article from a computer trade magazine,
 
     ![Screenshot of text summarization results in the chat playground.](./media/text_summary.png)
 
+    > **TIP**: If an error occurs due to instant reference quota still being initialized, in the **Model** list, select **Browse more models** and then search for and deploy any available gpt-5 or later model.
+
     Large language models (LLMs) are built on machine learning techniques that have their origins in natural language processing and text analysis, so they're good at summarizing text, extracting named entities (such as people and place names), and classifying documents based on sentiment, topic, style, and other factors.
 
 ## Use a specialized language analysis tool
