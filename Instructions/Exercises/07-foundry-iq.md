@@ -117,7 +117,11 @@ Foundry IQ is a central connection point for data sources that agents can use as
 
 1. Wait for the Foundry IQ resource to be created and configured for secure access.
 
-    When your Foundry IQ resource is ready, the page will list your knowledge bases (currently there are none).
+    You may need to refresh the page.
+
+1. When it's ready, select your Foundry IQ resource and connect to it.
+
+    When your Foundry IQ resource is connected, the page will list your knowledge bases (currently there are none).
 
     ![Screenshot of the Foundry IQ knowledge bases page.](./media/foundry_iq_knowledge_bases.png)
 
@@ -126,9 +130,8 @@ Foundry IQ is a central connection point for data sources that agents can use as
 1. Select **Create a knowledge base**, and complete the basic configuration of the knowledge base by assigning the following values:
     - **Name**: `expenses-documentation`
     - **Description**: `Expense guidelines for employees`
-    - **Chat completions model**: *Select the existing model deployment*
-    - **Retrieval reasoning effort**: Low
-    - **Retrieval instructions**: `Use the expenses-documentation source for all questions related to expense claim policies and procedures`
+
+    Leave the **Improve retrieval** section unconfigured.
 
     > **Note**: The *retrieval instructions* are used by Foundry IQ to guide how knowledge is searched for in the available knowledge bases (in this case, there's only one knowledge base; but there could be more!)
 
@@ -179,6 +182,8 @@ Now you're ready to use the new knowledge store in the expenses agent.
     ![Screenshot of the agent response.](./media/expenses_agent_with_knowledge.png)
 
     The expenses agent is now using Foundry IQ to access the expenses documentation knowledge store when needed to answer a user's question.
+
+    > **Tip**: If an error occurs when calling the Foundry IQ tool, wait a minute or so then restart the chat converstaion and try again.
 
 ## Summary
 
