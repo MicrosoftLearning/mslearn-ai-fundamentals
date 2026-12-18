@@ -117,13 +117,11 @@ Foundry IQ is a central connection point for data sources that agents can use as
 
 1. Wait for the Foundry IQ resource to be created and configured for secure access.
 
-    You may need to refresh the page.
-
-1. When it's ready, select your Foundry IQ resource and connect to it.
-
     When your Foundry IQ resource is connected, the page will list your knowledge bases (currently there are none).
 
     ![Screenshot of the Foundry IQ knowledge bases page.](./media/foundry_iq_knowledge_bases.png)
+
+    > **Tip**: If the knowldge bases page is not displayed after a few minutes, refresh the page, select your new Foundry IQ resource, and connect to it.
 
 ### Create a knowledge base
 
